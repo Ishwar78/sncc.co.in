@@ -1,0 +1,99 @@
+.axone-page {
+  width: 100%;
+  min-height: 620px;
+  background: #f8f8fc;
+  padding-bottom: 70px;
+}
+.inner-hero {
+  width: 100%;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(110deg, #17164b, #35216d);
+  color: #ffffff;
+  border-bottom: 4px solid #e9b842;
+}
+.inner-hero-content {
+  width: min(100% - 56px, 1380px);
+  margin: 0 auto;
+  padding: 42px 0;
+}
+.inner-hero-content span {
+  color: #e9c66b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+}
+.inner-hero-content h1 {
+  margin: 12px 0 8px;
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 48px);
+  color: #ffffff;
+}
+.inner-hero-content p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #e7e5f3;
+}
+.inner-page-container {
+  width: min(100% - 56px, 1380px);
+  margin: 0 auto;
+}
+.inner-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 22px 0;
+  font-size: 13px;
+  color: #77738b;
+}
+.inner-breadcrumb a {
+  color: #8a5a12;
+  text-decoration: none;
+}
+.inner-content-card {
+  background: #ffffff;
+  border: 1px solid #ebe7f4;
+  border-radius: 14px;
+  padding: clamp(22px, 4vw, 42px);
+  box-shadow: 0 8px 25px rgba(24, 20, 66, .06);
+}
+.inner-content-card h2 {
+  margin: 0 0 18px;
+  color: #21145a;
+  font-family: Georgia, serif;
+  font-size: 30px;
+}
+.inner-content-card p {
+  max-width: 1050px;
+  color: #42404e;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 16px;
+}
+.inner-page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+.inner-page-actions a {
+  padding: 12px 20px;
+  border-radius: 6px;
+  background: #f2a51c;
+  color: #17164b;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+.inner-page-actions a:last-child {
+  background: #17164b;
+  color: #ffffff;
+}
+@media (max-width: 600px) {
+  .inner-hero-content, .inner-page-container { width: calc(100% - 30px); }
+  .inner-hero { min-height: 190px; }
+  .inner-content-card p { font-size: 15px; }
+}

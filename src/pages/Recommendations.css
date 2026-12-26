@@ -1,0 +1,264 @@
+
+/* =====================================
+   BENEFITS AND RECOMMENDATIONS PAGE
+===================================== */
+
+.recommendations-page {
+  width: 100%;
+  min-height: 600px;
+  background: #f2f2f2;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* =====================================
+   PAGE HEADING
+===================================== */
+
+.recommendations-heading {
+  width: 100%;
+  background: #ffffff;
+  text-align: center;
+  padding: 12px 20px 15px;
+  border-bottom: 5px solid #f58b13;
+}
+
+.recommendations-heading h1 {
+  margin: 0;
+  color: #292929;
+  font-family: "Oswald", sans-serif;
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* =====================================
+   MAIN SECTION
+===================================== */
+
+.recommendations-section {
+  width: 100%;
+  padding: 50px 25px;
+  background: #f2f2f2;
+}
+
+.recommendations-grid {
+  max-width: 1288px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  align-items: stretch;
+}
+
+/* =====================================
+   CARDS
+===================================== */
+
+.recommendation-card {
+  background: #1c164f;
+  color: #ffffff;
+  min-height: 465px;
+  padding: 25px 38px 32px;
+  border-radius: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-shadow: 0 8px 20px rgba(245, 139, 19, 0.40);
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.recommendation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(245, 139, 19, 0.5);
+}
+
+/* =====================================
+   ICON
+===================================== */
+
+.recommendation-icon {
+  width: 64px;
+  height: 64px;
+  background: #ffffff;
+  color: #1c164f;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 28px;
+  flex-shrink: 0;
+}
+
+/* =====================================
+   CARD HEADING
+===================================== */
+
+.recommendation-card h2 {
+  color: #ffffff;
+  font-family: "Oswald", sans-serif;
+  font-size: 23px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0 0 38px;
+}
+
+/* =====================================
+   CARD CONTENT
+===================================== */
+
+.recommendation-content {
+  width: 100%;
+  text-align: center;
+}
+
+.recommendation-content p {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+  margin: 0;
+  text-align: center;
+}
+
+/* =====================================
+   RECOMMENDATION ITEM
+===================================== */
+
+.recommendation-item {
+  width: 100%;
+}
+
+.recommendation-item h3 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.7;
+  text-align: left;
+  margin: 0 0 8px;
+}
+
+.recommendation-item p {
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: center;
+  margin: 0;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1000px) {
+
+  .recommendations-grid {
+    gap: 25px;
+  }
+
+  .recommendation-card {
+    padding: 25px 25px 30px;
+  }
+
+  .recommendation-card h2 {
+    margin-bottom: 28px;
+  }
+
+  .recommendation-content p {
+    font-size: 14px;
+  }
+
+  .recommendation-item h3 {
+    font-size: 14px;
+  }
+
+  .recommendation-item p {
+    font-size: 14px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 700px) {
+
+  .recommendations-heading {
+    padding: 14px 12px;
+  }
+
+  .recommendations-heading h1 {
+    font-size: 29px;
+    line-height: 1.4;
+  }
+
+  .recommendations-section {
+    padding: 30px 16px;
+  }
+
+  .recommendations-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .recommendation-card {
+    min-height: auto;
+    padding: 28px 22px 32px;
+    border-radius: 15px;
+  }
+
+  .recommendation-icon {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 22px;
+  }
+
+  .recommendation-card h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+  }
+
+  .recommendation-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .recommendation-item h3 {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .recommendation-item p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 400px) {
+
+  .recommendations-heading h1 {
+    font-size: 24px;
+  }
+
+  .recommendation-card {
+    padding: 24px 17px;
+  }
+
+  .recommendation-card h2 {
+    font-size: 20px;
+  }
+
+  .recommendation-content p {
+    font-size: 13px;
+  }
+
+}

@@ -1,0 +1,1036 @@
+
+/* =========================================
+   SNCC INDIA - BYLAWS PAGE
+========================================= */
+
+.bylaws-page {
+  --bylaws-navy: #17164b;
+  --bylaws-navy-light: #24235f;
+  --bylaws-gold: #c99a3b;
+  --bylaws-orange: #f28b16;
+  --bylaws-text: #42445a;
+  --bylaws-muted: #77798a;
+  --bylaws-border: #e8e7ef;
+
+  width: 100%;
+  background: #f7f8fc;
+  color: var(--bylaws-text);
+  font-family: "Montserrat", sans-serif;
+  overflow: hidden;
+}
+
+.bylaws-page * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.bylaws-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    115deg,
+    #0b0a46 0%,
+    #141361 52%,
+    #0c124f 100%
+  );
+  padding: 36px 28px;
+  color: #ffffff;
+  border-bottom: 3px solid #dfb544;
+}
+
+.bylaws-hero-waves {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 0% 80%, rgba(223, 181, 68, 0.28) 0%, transparent 42%),
+    radial-gradient(ellipse at 100% 75%, rgba(223, 181, 68, 0.24) 0%, transparent 45%);
+}
+
+.bylaws-hero-waves::before,
+.bylaws-hero-waves::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 160px;
+  border-top: 6px solid rgba(236, 198, 92, 0.55);
+  border-radius: 50%;
+}
+
+.bylaws-hero-waves::before {
+  bottom: -95px;
+  left: -65px;
+  transform: rotate(-28deg);
+}
+
+.bylaws-hero-waves::after {
+  bottom: -90px;
+  right: -60px;
+  transform: rotate(24deg);
+}
+
+.bylaws-hero-brain {
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 290px;
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.bylaws-hero-brain svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bylaws-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1320px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.bylaws-hero-logo-box {
+  flex-shrink: 0;
+}
+
+.bylaws-logo {
+  width: 132px;
+  height: 132px;
+  object-fit: contain;
+  padding: 6px;
+  background: #ffffff;
+  border-radius: 50%;
+  border: 3px solid #e6c15a;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  display: block;
+}
+
+.bylaws-hero-vdivider {
+  width: 1.5px;
+  height: 136px;
+  background: rgba(230, 193, 90, 0.55);
+  flex-shrink: 0;
+}
+
+.bylaws-hero-info {
+  text-align: left;
+  max-width: 680px;
+}
+
+.bylaws-hero-info h1 {
+  margin: 0 0 8px;
+  font-family: Georgia, serif;
+  font-size: clamp(26px, 3.2vw, 38px);
+  line-height: 1.12;
+  font-weight: 700;
+  color: #f0ca63;
+  letter-spacing: 0.5px;
+}
+
+.bylaws-hero-subrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.bylaws-hero-short {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.bylaws-hero-pill {
+  display: inline-block;
+  padding: 4px 20px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #e7bf4e, #f6d878);
+  color: #0d0b49;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.bylaws-hero-subtitle {
+  margin: 0 0 14px;
+  font-size: 15px;
+  color: #e4e3f2;
+  font-weight: 500;
+}
+
+.bylaws-hero-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 13.5px;
+  color: #f2f1f8;
+  font-weight: 600;
+}
+
+.bylaws-hero-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.bylaws-hero-meta svg {
+  color: #f0ca63;
+  flex-shrink: 0;
+}
+
+.bylaws-meta-sep {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.bylaws-introduction {
+  background: transparent;
+  padding: 36px 20px 14px;
+}
+
+.bylaws-intro-inner {
+  max-width: 1050px;
+  margin: auto;
+  text-align: center;
+}
+
+.bylaws-intro-overline {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #b7892c;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+}
+
+.bylaws-intro-overline span:first-child,
+.bylaws-intro-overline span:last-child {
+  width: 44px;
+  height: 1.5px;
+  background: #d8b55b;
+}
+
+.bylaws-intro-inner h2 {
+  margin: 10px 0 8px;
+  font-family: Georgia, serif;
+  font-size: clamp(22px, 2.8vw, 31px);
+  color: #110f52;
+  font-weight: 700;
+}
+
+.bylaws-intro-inner p {
+  margin: 0 auto;
+  color: #464760;
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+/* =========================================
+   MISSION AND VISION
+========================================= */
+
+.mission-vision {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 22px 25px 38px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.mission-vision-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: #fcfaf4;
+  padding: 22px 24px;
+  border-radius: 12px;
+  border: 1.5px solid #e2c574;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(23, 22, 75, 0.05);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.mission-vision-card::before {
+  content: "";
+  position: absolute;
+  left: -38px;
+  top: -20px;
+  bottom: -20px;
+  width: 140px;
+  background: linear-gradient(135deg, rgba(226, 197, 116, 0.26), rgba(226, 197, 116, 0.06));
+  border-radius: 0 80px 80px 0;
+  pointer-events: none;
+}
+
+.mission-vision-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(23, 22, 75, 0.1);
+}
+
+.mv-icon-wrap {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.mv-icon {
+  width: 62px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #121054;
+  color: #f4cf62;
+  border-radius: 50%;
+  box-shadow: 0 6px 16px rgba(18, 16, 84, 0.22);
+}
+
+.mv-body {
+  position: relative;
+  z-index: 1;
+}
+
+.mv-body > span {
+  display: block;
+  color: #b7882c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  margin-bottom: 6px;
+}
+
+.mv-body p {
+  color: #25263d;
+  font-size: 13.8px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* =========================================
+   MAIN DOCUMENT LAYOUT
+========================================= */
+
+.bylaws-layout {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 25px 65px;
+  display: grid;
+  grid-template-columns: 295px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.bylaws-sidebar {
+  position: sticky;
+  top: 105px;
+}
+
+.sidebar-inner {
+  background: linear-gradient(180deg, #100f4c 0%, #090836 100%);
+  border: 1px solid #23216b;
+  border-radius: 12px;
+  overflow: hidden;
+  padding-bottom: 12px;
+  box-shadow: 0 12px 30px rgba(10, 8, 56, 0.18);
+}
+
+.sidebar-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 18px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sidebar-heading-icon {
+  color: #eec452;
+  flex-shrink: 0;
+}
+
+.sidebar-heading span {
+  display: block;
+  color: #eec452;
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.sidebar-heading h3 {
+  margin: 3px 0 0;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.bylaws-navigation {
+  padding: 10px 8px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.bylaws-navigation a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 12px;
+  border-radius: 7px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background 0.22s ease, color 0.22s ease, padding-left 0.22s ease;
+}
+
+.bylaws-navigation a:last-child {
+  border-bottom: 0;
+}
+
+.bylaws-navigation a:hover {
+  background: rgba(241, 204, 93, 0.16);
+  color: #ffffff;
+}
+
+.bylaws-navigation a.active {
+  background: linear-gradient(90deg, #eec452, #f5d67b);
+  color: #0d0b49;
+  font-weight: 800;
+  border-bottom-color: transparent;
+}
+
+.nav-index {
+  font-size: 12px;
+  font-weight: 700;
+  color: #eec452;
+  flex-shrink: 0;
+}
+
+.bylaws-navigation a.active .nav-index {
+  color: #0d0b49;
+  font-weight: 800;
+}
+
+.nav-label {
+  flex: 1;
+  line-height: 1.35;
+}
+
+.nav-arrow {
+  flex-shrink: 0;
+  opacity: 0.75;
+}
+
+.bylaws-navigation a.active .nav-arrow {
+  opacity: 1;
+}
+
+/* =========================================
+   DOCUMENT SECTIONS
+========================================= */
+
+.bylaws-document {
+  min-width: 0;
+}
+
+.bylaws-section {
+  background: #ffffff;
+  border: 1px solid #e2e1ec;
+  border-radius: 12px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+  scroll-margin-top: 110px;
+  box-shadow: 0 6px 22px rgba(17, 15, 82, 0.04);
+}
+
+.bylaws-sec-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #eceaf4;
+}
+
+.bylaws-sec-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.bylaws-sec-num {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 18px 0 14px;
+  background: #121054;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 5px 0 0 5px;
+  flex-shrink: 0;
+}
+
+.bylaws-sec-ribbon {
+  position: absolute;
+  right: -12px;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-top: 18px solid transparent;
+  border-bottom: 18px solid transparent;
+  border-left: 12px solid #dfba4b;
+}
+
+.bylaws-sec-title-wrap h2 {
+  color: #110f52;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 700;
+  margin: 0;
+}
+
+.bylaws-sec-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fbf6e6;
+  border: 1px solid #ebd79a;
+  color: #c8982e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bylaws-paragraph {
+  color: #27283f;
+  font-size: 14.8px;
+  line-height: 1.85;
+  margin: 0 0 14px;
+  text-align: justify;
+}
+
+.bylaws-preamble-item {
+  position: relative;
+  padding-left: 20px;
+}
+
+.bylaws-preamble-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 8px;
+  height: 8px;
+  background: #dfb544;
+  border-radius: 2px;
+}
+
+.bylaws-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   NUMBERED CONTENT
+========================================= */
+
+.bylaws-numbered-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bylaws-content-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.content-number {
+  min-width: 42px;
+  height: 27px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  background: #f8f1dd;
+  border: 1px solid #e7d195;
+  color: #110f52;
+  font-size: 11.5px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.bylaws-content-row p {
+  margin: 2px 0 0;
+  color: #080808;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   BULLET LISTS
+========================================= */
+
+.bylaws-list,
+.bylaws-numbered-list {
+  padding-left: 24px;
+  margin: 12px 0 5px;
+}
+
+.bylaws-list li,
+.bylaws-numbered-list li {
+  color: #080808;
+  font-size: 15px;
+  line-height: 1.85;
+  padding-left: 5px;
+  margin-bottom: 6px;
+}
+
+.bylaws-list li::marker {
+  color: var(--bylaws-gold);
+}
+
+.bylaws-numbered-list li::marker {
+  color: var(--bylaws-navy);
+  font-weight: 700;
+}
+
+/* =========================================
+   SUBSECTIONS
+========================================= */
+
+.bylaws-subsection {
+  margin-top: 24px;
+  padding: 18px 20px;
+  background: #fafaff;
+  border-left: 3px solid var(--bylaws-gold);
+  border-radius: 5px;
+}
+
+.bylaws-subsection h3 {
+  margin: 0 0 12px;
+  color: var(--bylaws-navy);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.bylaws-subsection .bylaws-paragraph {
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   OFFICE BEARER CARDS
+========================================= */
+
+.office-bearer-card {
+  background: #ffffff;
+  border: 1px solid var(--bylaws-border);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 23px;
+}
+
+.office-bearer-card > h3 {
+  background: #f7f6fb;
+  color: var(--bylaws-navy);
+  font-size: 18px;
+  font-weight: 800;
+  padding: 17px 21px;
+  margin: 0;
+  border-bottom: 1px solid var(--bylaws-border);
+  border-left: 4px solid var(--bylaws-gold);
+}
+
+.office-bearer-content {
+  padding: 20px;
+}
+
+.office-content-block {
+  margin-bottom: 22px;
+}
+
+.office-content-block:last-child {
+  margin-bottom: 0;
+}
+
+.office-content-block h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--bylaws-navy);
+  font-size: 15px;
+  font-weight: 800;
+  margin: 0 0 12px;
+}
+
+.office-content-block h4 span {
+  width: 27px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  color: #ffffff;
+  background: var(--bylaws-navy);
+  font-size: 10px;
+}
+
+.office-content-block .bylaws-list {
+  margin-top: 0;
+}
+
+.duties-block {
+  padding-top: 20px;
+  border-top: 1px dashed #dedce8;
+}
+
+/* =========================================
+   END NOTE
+========================================= */
+
+.bylaws-end-note {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(
+    135deg,
+    #17164b,
+    #292660
+  );
+  border-radius: 12px;
+  color: #ffffff;
+}
+
+.end-note-icon {
+  color: #e6c274;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.bylaws-end-note h2 {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0 0 8px;
+}
+
+.bylaws-end-note p {
+  color: #e4d6ad;
+  font-size: 13px;
+  margin: 0 0 15px;
+}
+
+.bylaws-end-note span {
+  display: inline-block;
+  color: #ffffff;
+  border: 1px solid rgba(255,255,255,.3);
+  padding: 7px 18px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .bylaws-hero-brain {
+    width: 210px;
+    opacity: 0.45;
+  }
+
+  .bylaws-layout {
+    grid-template-columns: 245px minmax(0, 1fr);
+    gap: 18px;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .bylaws-section {
+    padding: 22px 20px;
+  }
+
+  .mission-vision {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .bylaws-sec-title-wrap h2 {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .bylaws-hero {
+    padding: 28px 16px 32px;
+  }
+
+  .bylaws-hero-brain {
+    display: none;
+  }
+
+  .bylaws-hero-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .bylaws-hero-vdivider {
+    width: 70px;
+    height: 1.5px;
+  }
+
+  .bylaws-hero-info {
+    text-align: center;
+  }
+
+  .bylaws-hero-subrow,
+  .bylaws-hero-meta {
+    justify-content: center;
+  }
+
+  .bylaws-logo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .bylaws-intro-inner p {
+    font-size: 13.5px;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 20px 16px 28px;
+  }
+
+  .mission-vision-card {
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .mv-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .bylaws-layout {
+    display: flex;
+    flex-direction: column;
+    padding: 0 14px 40px;
+    gap: 18px;
+  }
+
+  .bylaws-sidebar {
+    position: relative;
+    top: auto;
+    width: 100%;
+  }
+
+  .bylaws-navigation {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .bylaws-document {
+    width: 100%;
+  }
+
+  .bylaws-section {
+    padding: 20px 16px;
+    margin-bottom: 16px;
+  }
+
+  .bylaws-sec-title-wrap h2 {
+    font-size: 17px;
+  }
+
+  .bylaws-sec-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .bylaws-paragraph,
+  .bylaws-content-row p,
+  .bylaws-list li,
+  .bylaws-numbered-list li {
+    font-size: 13px;
+  }
+
+  .bylaws-subsection {
+    padding: 15px;
+  }
+
+  .office-bearer-content {
+    padding: 15px;
+  }
+
+  .office-bearer-card > h3 {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .bylaws-end-note h2 {
+    font-size: 18px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .bylaws-hero {
+    padding: 24px 12px 28px;
+  }
+
+  .bylaws-logo {
+    width: 86px;
+    height: 86px;
+  }
+
+  .bylaws-hero-info h1 {
+    font-size: 22px;
+  }
+
+  .bylaws-hero-short {
+    font-size: 16px;
+  }
+
+  .bylaws-hero-pill {
+    font-size: 12px;
+    padding: 3px 14px;
+  }
+
+  .bylaws-hero-meta {
+    font-size: 11.5px;
+    gap: 8px;
+  }
+
+  .bylaws-meta-sep {
+    display: none;
+  }
+
+  .mission-vision-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .bylaws-section {
+    padding: 18px 14px;
+  }
+
+  .bylaws-sec-header {
+    gap: 10px;
+  }
+
+  .bylaws-sec-num {
+    height: 30px;
+    font-size: 14px;
+    padding: 0 12px 0 10px;
+  }
+
+  .bylaws-sec-ribbon {
+    border-top-width: 15px;
+    border-bottom-width: 15px;
+    border-left-width: 10px;
+    right: -10px;
+  }
+
+  .bylaws-sec-title-wrap h2 {
+    font-size: 15.5px;
+  }
+
+  .bylaws-paragraph {
+    text-align: left;
+  }
+
+  .bylaws-content-row {
+    gap: 8px;
+  }
+
+  .content-number {
+    min-width: 37px;
+    font-size: 10px;
+  }
+
+  .office-content-block h4 {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   PRINT
+========================================= */
+
+@media print {
+  .bylaws-page {
+    background: #ffffff;
+  }
+
+  .bylaws-sidebar {
+    display: none;
+  }
+
+  .bylaws-layout {
+    display: block;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .bylaws-section,
+  .office-bearer-card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .bylaws-end-note {
+    break-inside: avoid;
+  }
+
+  .bylaws-navigation {
+    display: none;
+  }
+}

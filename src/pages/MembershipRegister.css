@@ -1,0 +1,592 @@
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.membership-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 45px 20px 70px;
+  background: #f5f6f9;
+  font-family: "Poppins", Arial, sans-serif;
+  color: #252535;
+  box-sizing: border-box;
+}
+
+.membership-page * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.membership-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 32px 35px 45px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.membership-header {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.membership-header-tag {
+  display: block;
+  color: #d9871b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  margin-bottom: 8px;
+}
+
+.membership-header h1 {
+  margin: 0;
+  text-align: center;
+  color: #252525;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 600;
+}
+
+.membership-header-line {
+  width: 100%;
+  height: 5px;
+  background: #f28b13;
+  margin: 20px 0 30px;
+}
+
+.membership-header > p {
+  color: #252525;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 3px;
+}
+
+.membership-header .membership-note {
+  color: #444444;
+}
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.membership-form {
+  width: 100%;
+}
+
+.membership-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.membership-column {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  min-width: 0;
+}
+
+/* =========================================
+   FORM FIELDS
+========================================= */
+
+.membership-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.membership-field label {
+  color: #171717;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.membership-field label span {
+  color: #e98518;
+}
+
+.membership-field input:not([type="radio"]):not([type="file"]),
+.membership-field textarea {
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 14px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #292929;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: all .3s ease;
+}
+
+.membership-field textarea {
+  min-height: 56px;
+  resize: vertical;
+}
+
+.membership-field input:focus,
+.membership-field textarea:focus {
+  border-color: #ee921d;
+  box-shadow: 0 0 0 3px rgba(238, 146, 29, .12);
+}
+
+.membership-field input::placeholder,
+.membership-field textarea::placeholder {
+  color: #999999;
+}
+
+/* First email field highlight */
+
+.membership-column:first-child
+.membership-field:first-child input {
+  border-color: #e99a28;
+}
+
+/* =========================================
+   PASSWORD
+========================================= */
+
+.membership-password-wrap {
+  width: 100%;
+  position: relative;
+}
+
+.membership-password-wrap input {
+  padding-right: 50px !important;
+}
+
+.membership-eye-btn {
+  position: absolute;
+  right: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  font-size: 17px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* =========================================
+   RADIO BUTTONS
+========================================= */
+
+.membership-radio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  padding-top: 3px;
+}
+
+.membership-radio {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  cursor: pointer;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1.6 !important;
+  margin: 0 !important;
+  color: #222222 !important;
+}
+
+.membership-radio input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  margin: 4px 0 0;
+  accent-color: #ed8b17;
+  cursor: pointer;
+}
+
+.membership-radio span {
+  color: #222222 !important;
+}
+
+/* =========================================
+   MEMBERSHIP CATEGORY
+========================================= */
+
+.membership-category-field {
+  margin-top: 7px;
+}
+
+.membership-category-field .membership-radio-list {
+  gap: 15px;
+}
+
+.membership-fee-box {
+  margin-top: 18px;
+  padding: 13px 16px;
+  background: #fff5e8;
+  border: 1px solid #f3d4aa;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.membership-fee-box span {
+  color: #5c4a34;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.membership-fee-box strong {
+  color: #d77d0e;
+  font-size: 19px;
+}
+
+/* =========================================
+   SUBHEADINGS
+========================================= */
+
+.membership-subheading {
+  margin: 10px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.membership-subheading h2 {
+  color: #252545;
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 23px;
+  font-weight: 600;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.membership-subheading > span {
+  flex: 1;
+  height: 2px;
+  background: #f0b45d;
+}
+
+/* =========================================
+   PAYMENT SECTION
+========================================= */
+
+.membership-payment-section {
+  margin-top: 35px;
+}
+
+.membership-payment-card {
+  margin-top: 20px;
+  padding: 25px;
+  background: #fafaff;
+  border: 1px solid #e9e7f1;
+  border-radius: 12px;
+}
+
+.membership-payment-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.membership-payment-icon {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #191747;
+  color: #f5b54d;
+  border-radius: 12px;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.membership-payment-info h3 {
+  color: #191747;
+  font-size: 16px;
+  margin: 0 0 5px;
+}
+
+.membership-payment-info p {
+  color: #777783;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Upload Box */
+
+.membership-upload-box {
+  width: 100%;
+  min-height: 150px;
+  border: 2px dashed #e6a34b;
+  border-radius: 10px;
+  background: #fffaf3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 7px;
+  cursor: pointer;
+  transition: all .3s ease;
+  padding: 20px;
+  text-align: center;
+}
+
+.membership-upload-box:hover {
+  background: #fff2df;
+  border-color: #ed8b17;
+}
+
+.membership-upload-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f28b13;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 24px;
+}
+
+.membership-upload-box strong {
+  color: #242242;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.membership-upload-box small {
+  color: #888888;
+  font-size: 12px;
+}
+
+.membership-upload-box input {
+  display: none;
+}
+
+/* =========================================
+   TOTAL FEE
+========================================= */
+
+.membership-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 25px;
+  padding: 18px 22px;
+  background: #191747;
+  border-radius: 9px;
+  color: #ffffff;
+}
+
+.membership-total span {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.membership-total strong {
+  color: #f7b84f;
+  font-size: 24px;
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.membership-submit-area {
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.membership-submit-btn {
+  min-width: 230px;
+  min-height: 60px;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 9px;
+  background: #f28b13;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  transition: all .3s ease;
+}
+
+.membership-submit-btn:hover {
+  background: #dc7908;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(242, 139, 19, .25);
+}
+
+.membership-submit-btn span {
+  font-size: 22px;
+}
+
+.membership-submit-area p {
+  color: #85858f;
+  font-size: 12px;
+  text-align: center;
+  margin: 0;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .membership-container {
+    padding: 28px 25px 35px;
+  }
+
+  .membership-grid {
+    gap: 25px;
+  }
+
+  .membership-field label {
+    font-size: 14px;
+  }
+
+  .membership-radio {
+    font-size: 13px !important;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+  .membership-page {
+    padding: 20px 12px 40px;
+  }
+
+  .membership-container {
+    padding: 23px 16px 30px;
+    border-radius: 9px;
+  }
+
+  .membership-header-tag {
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+
+  .membership-header h1 {
+    font-size: 29px;
+  }
+
+  .membership-header-line {
+    height: 4px;
+    margin: 15px 0 22px;
+  }
+
+  .membership-header > p {
+    font-size: 13px;
+  }
+
+  .membership-grid {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .membership-column {
+    gap: 19px;
+  }
+
+  .membership-field label {
+    font-size: 14px;
+  }
+
+  .membership-field input:not([type="radio"]):not([type="file"]),
+  .membership-field textarea {
+    min-height: 51px;
+    font-size: 14px;
+  }
+
+  .membership-radio-list {
+    gap: 13px;
+  }
+
+  .membership-radio {
+    font-size: 13px !important;
+  }
+
+  .membership-subheading h2 {
+    font-size: 21px;
+  }
+
+  .membership-payment-card {
+    padding: 17px;
+  }
+
+  .membership-total {
+    padding: 15px;
+  }
+
+  .membership-total span {
+    font-size: 13px;
+  }
+
+  .membership-total strong {
+    font-size: 20px;
+  }
+
+  .membership-submit-btn {
+    width: 100%;
+    min-height: 55px;
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .membership-container {
+    padding: 20px 12px 25px;
+  }
+
+  .membership-header h1 {
+    font-size: 25px;
+  }
+
+  .membership-radio {
+    font-size: 12px !important;
+  }
+
+  .membership-fee-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .membership-subheading h2 {
+    font-size: 19px;
+  }
+}

@@ -1,0 +1,304 @@
+/* Main Page */
+
+.applyFNCC-page {
+  width: 100%;
+  min-height: 620px;
+  padding: 65px 25px;
+  background: #ffffff;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main Wrapper */
+
+.fncc-login-wrapper {
+  width: 100%;
+  max-width: 1590px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 220px;
+  align-items: start;
+}
+
+/* Common Card */
+
+.fncc-login-card,
+.fncc-support-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.09);
+  border: 1px solid #f1f1f1;
+}
+
+/* Login Card */
+
+.fncc-login-card {
+  padding: 30px 48px 48px;
+  min-height: 460px;
+}
+
+/* Login Heading */
+
+.fncc-login-heading {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  margin-bottom: 8px;
+}
+
+.fncc-login-logo {
+  width: 165px;
+  height: 145px;
+  object-fit: contain;
+}
+
+.fncc-login-heading h1 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: 700;
+  color: #df984b;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Form */
+
+.fncc-login-form {
+  width: 100%;
+}
+
+.fncc-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 23px;
+}
+
+.fncc-form-group label {
+  color: #393939;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.fncc-form-group input {
+  width: 100%;
+  height: 57px;
+  padding: 0 14px;
+  border: 1px solid #cccccc;
+  border-radius: 9px;
+  outline: none;
+  font-size: 16px;
+  color: #333333;
+  background: #ffffff;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.fncc-form-group:first-child input {
+  border-color: #e99a28;
+}
+
+.fncc-form-group input:focus {
+  border-color: #f28b13;
+  box-shadow: 0 0 0 3px rgba(242, 139, 19, 0.12);
+}
+
+.fncc-form-group input::placeholder {
+  color: #888888;
+  font-size: 16px;
+}
+
+/* Login Button */
+
+.fncc-login-btn {
+  width: 100%;
+  height: 64px;
+  border: none;
+  border-radius: 9px;
+  background: #df984b;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fncc-login-btn:hover {
+  background: #df984b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(242, 139, 19, 0.25);
+}
+
+/* Forgot Password */
+
+.fncc-forgot-link {
+  display: block;
+  width: fit-content;
+  margin: 8px auto 0;
+  color: #222222;
+  font-size: 16px;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.fncc-forgot-link:hover {
+  color: #e98518;
+}
+
+/* Support Card */
+
+.fncc-support-card {
+  min-height: 370px;
+  padding: 32px 35px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.fncc-support-card h2 {
+  margin: 0 0 23px;
+  color: #e98518;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.fncc-support-image {
+  width: 100%;
+  max-width: 350px;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 27px;
+}
+
+.fncc-support-email {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #111111;
+  font-size: 19px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.fncc-support-email:hover {
+  color: #e98518;
+}
+
+.fncc-email-icon {
+  font-size: 23px;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 1100px) {
+  .fncc-login-wrapper {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 35px;
+  }
+
+  .fncc-login-card {
+    padding: 28px;
+  }
+
+  .fncc-login-heading {
+    gap: 25px;
+  }
+
+  .fncc-login-logo {
+    width: 130px;
+    height: 125px;
+  }
+
+  .fncc-login-heading h1 {
+    font-size: 24px;
+  }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  .applyFNCC-page {
+    padding: 35px 18px;
+  }
+
+  .fncc-login-wrapper {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    max-width: 550px;
+  }
+
+  .fncc-login-card {
+    min-height: auto;
+    padding: 25px 22px 35px;
+  }
+
+  .fncc-login-heading {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+
+  .fncc-login-logo {
+    width: 135px;
+    height: 125px;
+  }
+
+  .fncc-login-heading h1 {
+    font-size: 25px;
+  }
+
+  .fncc-form-group input {
+    height: 53px;
+  }
+
+  .fncc-login-btn {
+    height: 55px;
+    font-size: 17px;
+  }
+
+  .fncc-support-card {
+    min-height: auto;
+    padding: 28px 20px;
+  }
+
+  .fncc-support-card h2 {
+    font-size: 23px;
+  }
+
+  .fncc-support-image {
+    max-width: 100%;
+    height: 220px;
+  }
+
+  .fncc-support-email {
+    font-size: 16px;
+  }
+}
+
+/* Small Mobile */
+
+@media (max-width: 400px) {
+  .fncc-login-card {
+    padding: 22px 16px 30px;
+  }
+
+  .fncc-login-heading h1 {
+    font-size: 22px;
+  }
+
+  .fncc-support-image {
+    height: 185px;
+  }
+
+  .fncc-support-email {
+    font-size: 14px;
+  }
+}
